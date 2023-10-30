@@ -3,8 +3,6 @@ There are a vast array of fonts available on the internet, each with its own dis
 
 With DevForum Modified (Mobile), you can change the Font Type to whichever one suit you.
 
-
-# Desktop
 ## How to Change Font Type
 1) Go to the Variables Section of the DevForum Modified Theme (check [here](https://github.com/ThatOneUnoriginal/DevForum-Modified/wiki/Variables) to learn how to access it if you don't know already)
 2) Scroll Down Until You See ``Font Type`` or ``Heading Font Type``
