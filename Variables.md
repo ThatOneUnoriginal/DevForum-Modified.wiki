@@ -17,14 +17,14 @@ Variables are the Centre of this Extension. With the variables, you can change v
 | Footer ``📱`` ``💻`` | Default<br>RemoveRecommended<br>RemoveExternalLinks<br>RemoveBoth | **Default:** Does Nothing<br>**RemoveRecommended:** Removes the Recommended Topics Under Topic Pages<br>**RemoveExternalLinks:** Removes the Roblox External Links Under All Pages<br>**RemoveBoth:** Removes Both|
 | Remove Above Footer Spacing ``📱`` | 0<br>1 | 0: Does Nothing<br>1: Removes the Spacing the Page Adds Between the Footer and Contents Above |
 | Topic Slider | 0<br>1 | 0: Does Nothing<br>1: Removes the Topic Progress Bar/Slide from Topic Pages |
-| Remove Spacing ``📱``[^4]| 0<br>1 | 0: Does Nothing<br>1: Removes the Margins and Padding from Elements, making the page more condensed|
+| Remove Spacing ``📱``[^3]| 0<br>1 | 0: Does Nothing<br>1: Removes the Margins and Padding from Elements, making the page more condensed|
 | Category Information ``💻`` ``📱``<sup>Read Notes</sup>| Default<br>RemoveDescriptions<br>RemoveSubcategoryListings<br>RemoveBoth | Default: Does Nothing<br>RemoveDescriptions: Removes the Descriptions from (Sub)Category Listings<br>RemoveSubcategoryListings: Removes the Subcategory Listings on Category Listings[^2]<br>RemoveBoth: Remove Both |
 | Category Topic Information ``💻`` ``📱``<sup>Read Notes</sup>| Default<br>RemoveLatest<br>RemoveTopics<br>RemoveBoth | Default: Does Nothing<br>RemoveLatest: Removes the Latest Section From the Category Listings<br>RemoveTopics: Removes the Topics Section From the Category Listing[^2]<br>RemoveBoth: Removes Both |
-| Topic Information ``💻``| Default<br>RemoveOriginalFrequentPosters<br>RemoveRepliesViewsAndActivity<br>RemoveBoth | Default: Does Nothing<br>RemoveOriginalFrequentPosters: Removes the Frequent/Original Posters Section from Topic List[^3]<br>RemoveRepliesViewsAndActivity: Removes the Replies, Views and Activity Section from Topic List | 
+| Topic Information ``💻``| Default<br>RemoveOriginalFrequentPosters<br>RemoveRepliesViewsAndActivity<br>RemoveBoth | Default: Does Nothing<br>RemoveOriginalFrequentPosters: Removes the Frequent/Original Posters Section from Topic List[^4]<br>RemoveRepliesViewsAndActivity: Removes the Replies, Views and Activity Section from Topic List | 
 | Topic Tags  ``💻``| Default<br>RemoveNonSubcategoryTags<br>RemoveCategoryTags<br>RemoveBoth| Default: Does Nothing<br>RemoveNonSubcategoryTags: Removes any non (Sub)Category tags from Topic List<br>RemoveCategoryTags: Removes (Sub)Category Tags from Topic List<br>RemoveBoth: Removes Both |
 | [BETA] Theme Type  ``💻``| Default: 0 | Changes the Theme to Custom Designed Ones, Subject to Change | 
 
 [^1]: Note it will act as if there was never any spoilers to begin with, so its not possible to unreveal spoilers when this option is enabled.
 [^2]: On DevForum Modified Mobile this option is split into ``Remove Subcategory Listings`` and ``Remove Category Topic Stats`` though will produce similar results.
-[^3]: Note as the Frequent/Original Poster Section Relies on User Avatars being shown, if ``Show Avatar Icons`` is disabled, the Frequent/Original Poster Section will be Disabled Regardless of this Options Setting
-[^4]: If you're looking for a version of this for the Desktop View, use the seperate [DevForum Condensed Theme](https://github.com/ThatOneUnoriginal/DevForum-Condensed/tree/main)
+[^3]: If you're looking for a version of this for the Desktop View, use the seperate [DevForum Condensed Theme](https://github.com/ThatOneUnoriginal/DevForum-Condensed/tree/main)
+[^4]: Note as the Frequent/Original Poster Section Relies on User Avatars being shown, if ``Show Avatar Icons`` is disabled, the Frequent/Original Poster Section will be Disabled Regardless of this Options Setting
