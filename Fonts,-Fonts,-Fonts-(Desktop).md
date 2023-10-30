@@ -6,7 +6,7 @@ With DevForum Modified (Mobile), you can change the Font Type to whichever one s
 ## How to Change Font Type
 1) Go to the Variables Section of the DevForum Modified Theme (check [here](https://github.com/ThatOneUnoriginal/DevForum-Modified/wiki/Variables) to learn how to access it if you don't know already)
 2) Scroll Down Until You See ``Font Type`` or ``Heading Font Type``
-3) Delete the Default "Public Sans" and Type the Font Name of your Choice
+3) Delete the Default "Arial" and Type the Font Name of your Choice
 ## Changing Fonts
 ### 1. System Fonts
 #### What Are They + Where to Find
