@@ -25,6 +25,9 @@ Variables are the Centre of this Extension. With the variables, you can change v
 | [BETA] Theme Type  ``💻``| Default: 0 | Changes the Theme to Custom Designed Ones, Subject to Change | 
 
 [^1]: Note it will act as if there was never any spoilers to begin with, so its not possible to unreveal spoilers when this option is enabled.
+
 [^2]: On DevForum Modified Mobile this option is split into ``Remove Subcategory Listings`` and ``Remove Category Topic Stats`` though will produce similar results.
+
 [^3]: If you're looking for a version of this for the Desktop View, use the seperate [DevForum Condensed Theme](https://github.com/ThatOneUnoriginal/DevForum-Condensed/tree/main)
-[^4]: Note as the Frequent/Original Poster Section Relies on User Avatars being shown, if ``Show Avatar Icons`` is disabled, the Frequent/Original Poster Section will be Disabled Regardless of this Options Setting
+
+[^4]: Note as the Frequent/Original Poster Section Relies on User Avatars being shown, if ``Show Avatar Icons`` is disabled, the Frequent/Original Poster Section will be Disabled Regardless of this Options Setting.
