@@ -58,20 +58,5 @@ Depending on the service you're using to get the fonts from, you'll have to fetc
 
 Once you've grabbed this, click the extension and click the Pencil Icon, this'll open a new tab with the Source Code of the Stylus Theme. Scroll down until you see the ``@import`` for the Public Sans and Open Dyslexic fonts. Create a new like between this and ``:root``. Then, type ``@import url('[Link Here]');`` After you've done this, go to the Variables section, go to ``Font Type`` or ``Heading Font Type`` and swap the name with the one you're changing it to.
 
-# Mobile
-## How to Change Font Type
-1) Go to the Variables Section of the DevForum Modified Theme (check [here](https://github.com/ThatOneUnoriginal/DevForum-Modified/wiki/Variables) to learn how to access it if you don't know already)
-2) Scroll Down Until You See ``Font Type`` or ``Heading Font Type``
-3) Delete the Default "Public Sans" and Type the Font Name of your Choice
-### 1. System Fonts
-#### What Are They + Where to Find
-System Fonts are either ``1) Fonts automatically downloaded by your Operating System`` or ``2) Fonts you've downloaded onto your device``. To see fonts that are downloaded on your system, go to;<br>
-
-<b>Samsung (Android):</b>
-1) Open Settings App
-2) Scroll Down and tap "Display"
-3) Scroll Down and tap "Font size and style"
-4) Tap "Font Style"
-
 > [!NOTE]
 > Whenever you update, Stylus will **overwrite** any local edits made to the Stylus theme, so if you have installed/inserted fonts through this method, save the imports you added somewhere else and add them back in once you've updated! Otherwise they wont appear.
